@@ -1,0 +1,16 @@
+dn: ou=users,dc=company,dc=local
+objectClass: organizationalUnit
+ou: users
+
+dn: uid=budi,ou=users,dc=company,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: top
+cn: Budi
+sn: Budi
+uid: budi
+uidNumber: 1000
+gidNumber: 1000
+homeDirectory: /home/budi
+mail: budi@company.local
+userPassword: budi123
